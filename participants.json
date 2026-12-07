@@ -1,0 +1,20 @@
+{
+  "group": {
+    "Description": "Clinical diagnostic group evaluated by board-certified psychiatrist and clinical psychologist using DSM-5 criteria",
+    "Levels": {
+      "schizophrenia": "Patient diagnosed with schizophrenia (DSM-5 criteria)",
+      "control": "Demographically age-matched healthy control free of neurological or psychiatric disorders"
+    }
+  },
+  "sex": {
+    "Description": "Biological sex of the participant",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "age": {
+    "Description": "Participant age in years at the time of EEG acquisition",
+    "Units": "years"
+  }
+}

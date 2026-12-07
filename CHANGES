@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-EEG curation of ASEEG (Zenodo 10.5281/zenodo.18029536: 101 participants [51 schizophrenia + 50 healthy controls], 198 continuous 300 s 128 Hz 19-ch Mitsar resting-state eyes-closed and eyes-open BrainVision EEG recordings).

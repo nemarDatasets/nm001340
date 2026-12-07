@@ -1,0 +1,38 @@
+{
+  "Name": "ASEEG: Atieh Schizophrenia EEG, a novel high-quality dataset designed to advance biomarker research",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Sara Bagherzadeh",
+    "MohammadReza Norouzi",
+    "Fatemeh Farokhshad",
+    "Pouya Tolou Koroushi",
+    "Amirhesam Ghasri",
+    "Sepideh Bahri Hampa",
+    "Reza Kazemi",
+    "Reza Rostami",
+    "Ahmad Shalbaf"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "The ethics review board at Shahid Beheshti University of Medical Sciences has approved this study as part of the defined diagnostic research project. All studies and activities are conducted under the ethics code number IR.SBMU.MSP.REC.1404.441 and adhere to the principles of ethical research. Patient privacy has been prioritized throughout the process. The data repository for this study was organized based on established ethical guidelines and board standards. Informed consent was obtained from all subjects and/or their legal guardian(s)/ parents."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/18029536",
+      "DOI": "10.5281/zenodo.18029536",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-026-07968-9"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework HDF5 MAT to BrainVision BIDS-EEG converter",
+      "Description": "Unpacked EC.rar and EO.rar from Zenodo 10.5281/zenodo.18029536 and converted all 198 19x38400 HDF5 .mat EEG matrices into IEEE_FLOAT_32 BrainVision BIDS-EEG with participants info.xlsx demographics."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "TaskName": "eyesclosed",
+  "TaskDescription": "5-minute continuous eyes-closed resting-state EEG in a dimmed (~50 lux) sound-attenuated room (ASEEG, Bagherzadeh et al., Scientific Data 2026).",
+  "Manufacturer": "Mitsar",
+  "ManufacturersModelName": "Mitsar-EEG 21-channel clinical system",
+  "EEGPlacementScheme": "10-20",
+  "EEGReference": "A1",
+  "EEGGround": "A2",
+  "SamplingFrequency": 128.0,
+  "PowerLineFrequency": 50,
+  "EEGChannelCount": 19,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": "n/a",
+  "SoftwareFilters": {
+    "BandpassFilter": {
+      "LowCutoffHz": 1.0,
+      "HighCutoffHz": 45.0,
+      "FilterType": "4th-order Butterworth (EEGLAB v2025.0)"
+    },
+    "NotchFilter": {
+      "FrequencyHz": 50.0
+    },
+    "Downsampling": {
+      "OriginalSamplingFrequencyHz": 500.0,
+      "ResampledFrequencyHz": 128.0
+    }
+  },
+  "RecordingType": "continuous",
+  "RecordingDuration": 259.0,
+  "InstitutionName": "Atieh Clinic, Tehran, Iran"
+}
