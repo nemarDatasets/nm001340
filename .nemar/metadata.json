@@ -1,0 +1,110 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Sara Bagherzadeh": {
+      "orcid": "0000-0003-2980-8866",
+      "affiliations": [
+        {
+          "name": "Islamic Azad University, Science and Research Branch",
+          "identifier": "https://ror.org/03187yj51",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "MohammadReza Norouzi": {
+      "orcid": "0009-0007-1765-8537",
+      "affiliations": [
+        {
+          "name": "Department of Biotechnology, College of Science, University of Tehran"
+        }
+      ]
+    },
+    "Fatemeh Farokhshad": {},
+    "Pouya Tolou Koroushi": {},
+    "Amirhesam Ghasri": {},
+    "Sepideh Bahri Hampa": {},
+    "Reza Kazemi": {},
+    "Reza Rostami": {},
+    "Ahmad Shalbaf": {
+      "orcid": "0000-0002-1595-7281",
+      "affiliations": [
+        {
+          "name": "Shahid Beheshti University of Medical Sciences",
+          "identifier": "https://ror.org/034m2b326",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.18029536",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-026-07968-9",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001340",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001340",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "ASEEG: Atieh Schizophrenia EEG, a novel high-quality dataset designed to advance biomarker research",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "551 MB (398 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "ASEEG is a resting-state clinical EEG dataset comprising 198 five-minute recordings from 101 participants: 51 patients with DSM-5 schizophrenia and 50 age-matched healthy controls. Data were acquired with a 19-channel Mitsar system (10-20 montage) at Atieh Clinic, Tehran, during eyes-closed and eyes-open conditions. The recordings were minimally preprocessed (1-45 Hz bandpass, 50 Hz notch, downsampled to 128 Hz) and are intended to support biomarker and machine learning research on schizophrenia.",
+  "methods_description": "Continuous scalp EEG was recorded at 500 Hz with a 21-channel Mitsar system (19 channels in 10-20 montage, A1 reference, A2 ground) during 5-minute eyes-closed and eyes-open resting states. Upstream preprocessing in EEGLAB used a 1-45 Hz 4th-order Butterworth bandpass, a 50 Hz notch filter, and downsampling to 128 Hz, with no ICA, ASR, or interpolation. Recordings were converted to BrainVision BIDS-EEG format.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Schizophrenia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "biomarker"
+    },
+    {
+      "term": "eyes closed"
+    },
+    {
+      "term": "eyes open"
+    },
+    {
+      "term": "clinical EEG"
+    }
+  ],
+  "source_hash": "27df4c7d941e385a97cf5aa16a8907cca573d24d35379f8d0699bb2c07d383ed"
+}
