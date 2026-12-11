@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "ASEEG: Atieh Schizophrenia EEG, a novel high-quality dataset designed to advance biomarker research",
+  "description": "ASEEG is a clinical resting-state EEG dataset comprising 198 five-minute recordings from 101 participants: 51 patients with DSM-5 schizophrenia and 50 age-matched healthy controls. Recordings were acquired with a 19-channel Mitsar system under eyes-closed and eyes-open conditions at Atieh Clinic, Tehran. This BIDS derivative release provides upstream-preprocessed data (1-45 Hz bandpass, 50 Hz notch, downsampled to 128 Hz) converted to BrainVision format, with demographic metadata, to support schizophrenia biomarker research.",
+  "methods_description": "Continuous scalp EEG was recorded with a 21-channel Mitsar system (10-20 montage, A1 reference, A2 ground) at 500 Hz during 5-minute eyes-closed and eyes-open resting states. Upstream preprocessing in EEGLAB applied a 1-45 Hz 4th-order Butterworth bandpass, a 50 Hz notch filter and downsampling to 128 Hz, without ICA, ASR, channel interpolation or segment deletion. The 19-channel HDF5 MAT matrices were converted to BrainVision BIDS-EEG.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Sara Bagherzadeh": {
       "orcid": "0000-0003-2980-8866",
@@ -37,6 +42,30 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Schizophrenia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "biomarker"
+    },
+    {
+      "term": "eyes-open eyes-closed"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.18029536",
@@ -59,14 +88,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "ASEEG: Atieh Schizophrenia EEG, a novel high-quality dataset designed to advance biomarker research",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "551 MB (398 files)"
   ],
@@ -79,32 +105,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "ASEEG is a resting-state clinical EEG dataset comprising 198 five-minute recordings from 101 participants: 51 patients with DSM-5 schizophrenia and 50 age-matched healthy controls. Data were acquired with a 19-channel Mitsar system (10-20 montage) at Atieh Clinic, Tehran, during eyes-closed and eyes-open conditions. The recordings were minimally preprocessed (1-45 Hz bandpass, 50 Hz notch, downsampled to 128 Hz) and are intended to support biomarker and machine learning research on schizophrenia.",
-  "methods_description": "Continuous scalp EEG was recorded at 500 Hz with a 21-channel Mitsar system (19 channels in 10-20 montage, A1 reference, A2 ground) during 5-minute eyes-closed and eyes-open resting states. Upstream preprocessing in EEGLAB used a 1-45 Hz 4th-order Butterworth bandpass, a 50 Hz notch filter, and downsampling to 128 Hz, with no ICA, ASR, or interpolation. Recordings were converted to BrainVision BIDS-EEG format.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Schizophrenia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "biomarker"
-    },
-    {
-      "term": "eyes closed"
-    },
-    {
-      "term": "eyes open"
-    },
-    {
-      "term": "clinical EEG"
-    }
-  ],
-  "source_hash": "27df4c7d941e385a97cf5aa16a8907cca573d24d35379f8d0699bb2c07d383ed"
+  "source_hash": "a8484c5fc5a1c8fdcab57207ae6945b8c7779eee938208f2fba3ac5e65dfb88d"
 }
