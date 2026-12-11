@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ASEEG: Atieh Schizophrenia EEG, a novel high-quality dataset designed to advance biomarker research",
-  "description": "ASEEG is a clinical resting-state EEG dataset comprising 198 five-minute recordings from 101 participants: 51 patients with DSM-5 schizophrenia and 50 age-matched healthy controls. Recordings were acquired with a 19-channel Mitsar system under eyes-closed and eyes-open conditions at Atieh Clinic, Tehran. This BIDS derivative release provides upstream-preprocessed data (1-45 Hz bandpass, 50 Hz notch, downsampled to 128 Hz) converted to BrainVision format, with demographic metadata, to support schizophrenia biomarker research.",
-  "methods_description": "Continuous scalp EEG was recorded with a 21-channel Mitsar system (10-20 montage, A1 reference, A2 ground) at 500 Hz during 5-minute eyes-closed and eyes-open resting states. Upstream preprocessing in EEGLAB applied a 1-45 Hz 4th-order Butterworth bandpass, a 50 Hz notch filter and downsampling to 128 Hz, without ICA, ASR, channel interpolation or segment deletion. The 19-channel HDF5 MAT matrices were converted to BrainVision BIDS-EEG.",
+  "description": "A resting-state clinical EEG dataset from 101 participants (51 patients with DSM-5 schizophrenia and 50 age-matched healthy controls) recorded at Atieh Clinic, Tehran, Iran. It contains 198 five-minute, 19-channel recordings, covering eyes-closed and eyes-open conditions, and totals 16.49 hours. This derivative BIDS release was converted from the preprocessed Zenodo recordings (1-45 Hz bandpass, 50 Hz notch, downsampled to 128 Hz) to support biomarker and machine learning research in schizophrenia.",
+  "methods_description": "Clinical EEG was recorded with a Mitsar 21-channel system using the international 10-20 montage, an A1 reference and an A2 ground. Native 500 Hz data were minimally preprocessed in EEGLAB with a 1-45 Hz 4th-order Butterworth bandpass, a 50 Hz notch filter and downsampling to 128 Hz. No ICA, ASR, channel interpolation or segment deletion was applied. The 19 x 38,400 MATLAB matrices were converted to BrainVision BIDS-EEG in IEEE_FLOAT_32 format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -52,18 +52,19 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "resting state"
     },
     {
-      "term": "resting state"
+      "term": "eyes closed"
+    },
+    {
+      "term": "eyes open"
     },
     {
       "term": "biomarker"
     },
     {
-      "term": "eyes-open eyes-closed"
+      "term": "healthy controls"
     }
   ],
   "related_identifiers": [
@@ -103,7 +104,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "a8484c5fc5a1c8fdcab57207ae6945b8c7779eee938208f2fba3ac5e65dfb88d"
+  "source_hash": "4ea9e2ad13ed0458f9e98f152dcaf28305908356497d279a29d6c2fd37913e28"
 }
