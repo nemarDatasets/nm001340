@@ -34,5 +34,6 @@
       "Name": "nemar-digestion-framework HDF5 MAT to BrainVision BIDS-EEG converter",
       "Description": "Unpacked EC.rar and EO.rar from Zenodo 10.5281/zenodo.18029536 and converted all 198 19x38400 HDF5 .mat EEG matrices into IEEE_FLOAT_32 BrainVision BIDS-EEG with participants info.xlsx demographics."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001340"
 }
