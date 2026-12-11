@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001340-blue)](https://doi.org/10.82901/nemar.nm001340)
+
 # ASEEG: Atieh Schizophrenia EEG, a novel high-quality dataset designed to advance biomarker research
 
 This repository holds a **preprocessed / derivative BIDS release** (`DatasetType="derivative"`) converted from the upstream preprocessed Zenodo BrainVision EEG recordings (`1–45 Hz` bandpass, `50 Hz` notch, downsampled from `500 Hz` to `128 Hz`).
