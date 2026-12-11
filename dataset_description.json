@@ -1,8 +1,8 @@
 {
   "Name": "ASEEG: Atieh Schizophrenia EEG, a novel high-quality dataset designed to advance biomarker research",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
-  "Version": "1.0.0",
+  "DatasetType": "derivative",
+  "Version": "1.0.1",
   "License": "CC-BY-4.0",
   "Authors": [
     "Sara Bagherzadeh",
